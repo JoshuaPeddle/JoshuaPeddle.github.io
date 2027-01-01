@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    :root { color: #175675 }
+    @media (prefers-color-scheme: dark) { :root { color: #8dd4f2 } }
+  </style>
+  <defs>
+    <pattern id="hatch" width="3" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+      <path d="M1 0v5" stroke-width="1.25"/>
+    </pattern>
+    <path id="gull" d="M0 1q6-1 10 4 2-5 9-5-6 1-9 7Q6 2 0 1" fill="currentColor" stroke-width=".65"/>
+  </defs>
+  <use href="#gull" transform="translate(83 59) rotate(-10) scale(1.2)"/>
+  <use href="#gull" transform="translate(126 39) rotate(12) scale(.87)"/>
+  <use href="#gull" transform="translate(138 74) rotate(-9) scale(.62)"/>
+  <g stroke-width=".85">
+    <path d="M8 151h94m-53-4h21m6 0h31m-85 8h30m7 0h54m-73 4h53m-74 4h11m7 0h31m-10 4h38m-22 4h46m-31 4h17m43 7h30m26-1h52"/>
+    <path d="M33 142h49m-30-3h35l10-1h22m-48-3 8-1h22m-18-3 10 1 17-2 13 1 9 3 9 1m-34 1h18M49 148h-9m-10-2h-9"/>
+    <path d="m7 148 13-3 8-1 7-3 8 1 20-7 10 1 12-5 11-2 5-2 11 2 7-1 18 5 8-1"/>
+  </g>
+  <!-- Tower and lantern -->
+  <g stroke-width="1.65">
+    <path d="m201 107 7-59h22l6 56m-30-58h26l-2 4h-22zM210 45V31h18v14m-21-14 12-9 12 9zM219 22V13"/>
+    <path fill="currentColor" d="m210 30 9-8 10 8zM207 47h24l-2 3h-20zM216 50h14l1 8h-15z"/>
+    <path d="M207 38h-3v7h30v-7h-3m-26 0h28m-18-6v13m8-13v13" stroke-width="1"/>
+    <path d="m222 50 1 34-1 17 13 1-6-52z" fill="url(#hatch)" stroke-width=".8"/>
+    <path fill="currentColor" d="m206 65 25-1 1 10-27 1zm8 17h2v5h-2zm-2 23V95q2-3 5 0v9z"/>
+    <path d="m236 92 12-9 11 10v8m-23-9v10m12-19h17l12 11h-18m16 0v8m-12-22v3m-2-3h4"/>
+    <path fill="currentColor" d="m248 84 11 10h17l-11-10zm-4 10h3v6h-3zm21 3h2v3h-2z"/>
+    <path d="M167 114v-7m10 4v-9m12 6v-8m-23 10 23-7 11-1m77 1 21 4 7-1m-20-6v5m11-2v4" stroke-width="1.2"/>
+  </g>
+  <!-- Headland -->
+  <path stroke-width="1.9" d="m92 158 8-4 9 1 11-12 11-1 7-6 4 1 6-12 12-3 3-7 18-5 19-3 6-2 25-2 8-2 14 1 7-1 21 2 17 5 6-1 9 4m-209 49 21 1 6-2 9 3 15-1 14 3 17-2 16 1 7-3 21 1 10-4 24 1 8-3 12 1 12-2 17 1"/>
+  <path fill="url(#hatch)" d="m103 157 19-12 11-1 6-5 6 1 9-13 10-3 6-8 19-5 17-2-6 6 4 2 21-11 17-1 7 3 13-5 30 5 11 4-18 4-10-2 7 5-12 7-12 15 16-4 9-11 23-7-13 12 5 5-7 7-6 9-18 1-17 3-26-2-22 6-23-1-14 2-19-4-6 2-12-3-13 2z"/>
+  <path stroke-width="1.45" d="m115 159 13-10 10-1 6-6 10 1 6-7 9-2 10-14 13-6m-56 45 7-7 9-3 2-6m-2 7 9 2 7-14 9-5 7-10 12-6m-17 42 14-13 8-13 15-6 6-11 20-9m-74 51 17-16 8-14 16-6 13-10m-13 48 17-12 4-9 15-10 6-14 8-5m-23 45 6-8 15-9 6-8 6-7m-8 28 15-8 6-12 17-10m-9 29 11-13 13-5m-37 16 13-12 7-1"/>
+  <path fill="currentColor" stroke-width=".6" d="m128 157 20-11-7 6-4 5zm22 0 14-3 4-9 7-5-5 8-2 8-8 4zm24 1 14-11 9-15 11-4-9 7-6 12-11 11zm19 0 11-7 4-9 15-14 8-11 7-2-10 15-12 9-5 9-11 10zm26-2 16-12 12-15-5 12-8 5-4 8zm22-2 14-9 6-4-6 9zm-87-23 16-14 8-1-10 5-6 8zm119 21 11-10 1-5 6-3-7 13z"/>
+  <g stroke-width="1.15">
+    <path d="M69 158h31m-16 5h42m-21 4h51m-28 5h27m8-5h45m-65 10h69m-26-5h52m-22-8h33m-15 5h20m-30 6h45m-15-12h36m-10-4h44m-27 6h9m-38 3h14M98 179h35m-68-2h7m88 9h47"/>
+    <path d="M36 170h11m54 4h9m11-25h-5m-2 21h8m38 2h15m-17 7h28m32 0h9m40-6h16m20-25h18m-12-6h6m-6-15h13"/>
+  </g>
+</svg>
